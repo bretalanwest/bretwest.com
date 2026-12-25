@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bret West</title>
+<meta name="description" content="Bret West, architect and designer in Phoenix, Arizona. Principal of West Design Studio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --sand: #f3e9dc; --clay: #c8643b; --ink: #2b2420; --sun: #e9a23b; }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    min-height: 100vh; display: grid; place-items: center; padding: 2rem;
+    background: var(--sand); color: var(--ink);
+    font-family: Futura, "Jost", "Century Gothic", sans-serif;
+  }
+  main { width: 100%; max-width: 26rem; text-align: center; }
+  svg { width: 9rem; height: auto; margin-bottom: 1.5rem; }
+  .sun { animation: rise 6s ease-in-out infinite alternate; transform-origin: center; }
+  @keyframes rise { from { transform: translateY(6px); } to { transform: translateY(-6px); } }
+  @media (prefers-reduced-motion: reduce) { .sun { animation: none; } }
+  h1 { font-size: 2.6rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+  p { margin: .5rem 0 2rem; font-size: 1.05rem; opacity: .8; }
+  a.btn {
+    display: block; margin: .75rem 0; padding: 1rem; border: 2px solid var(--ink);
+    border-radius: 999px; color: var(--ink); text-decoration: none; font-weight: 500;
+    letter-spacing: .08em; text-transform: uppercase; transition: background .2s, color .2s;
+  }
+  a.btn.primary { background: var(--clay); border-color: var(--clay); color: #fff; }
+  a.btn:hover, a.btn:focus-visible { background: var(--ink); border-color: var(--ink); color: var(--sand); }
+  nav.social { display: flex; justify-content: center; gap: 1.5rem; margin-top: 2rem; }
+  nav.social a { color: var(--ink); font-size: .9rem; letter-spacing: .08em; text-transform: uppercase; }
+  footer { margin-top: 3rem; font-size: .8rem; opacity: .6; }
+</style>
+</head>
+<body>
+<main>
+  <svg viewBox="0 0 120 80" role="img" aria-label="Desert sun over mountains and a saguaro">
+    <circle class="sun" cx="78" cy="30" r="14" fill="#e9a23b"/>
+    <path d="M0 70 L30 38 L50 56 L70 34 L120 70 Z" fill="#c8643b"/>
+    <path d="M0 80 V70 H120 V80 Z" fill="#2b2420"/>
+    <path d="M28 70 V44 a4 4 0 0 1 8 0 V70 M28 58 h-6 V50 a3 3 0 0 1 6 0 M36 54 h6 V46 a3 3 0 0 0 -6 0"
+          fill="none" stroke="#2b2420" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+
+  <h1>Bret West</h1>
+  <p>Architect &amp; designer, Phoenix, Arizona</p>
+
+  <a class="btn primary" href="https://westdesign.studio">West Design Studio</a>
+  <a class="btn" href="mailto:bretwest@pm.me">Say hello</a>
+
+  <!-- TODO: swap in your real profile URLs, delete any you don't want -->
+  <nav class="social" aria-label="Social links">
+    <a href="https://www.instagram.com/YOUR_HANDLE">Instagram</a>
+    <a href="https://www.linkedin.com/in/YOUR_HANDLE">LinkedIn</a>
+    <a href="https://www.houzz.com/pro/YOUR_HANDLE">Houzz</a>
+  </nav>
+
+  <footer>&copy; 2026 Bret West</footer>
+</main>
+</body>
+</html>
